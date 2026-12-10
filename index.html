@@ -1,374 +1,425 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
     <title>Youngjin Hong</title>
     <meta name="author" content="Youngjin Hong">
     <meta name="description" content="Youngjin Hong is a robotics PhD student at the University of Minnesota working on vision-language-action models and robot manipulation. Seeking a 2027 research internship.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <meta name="theme-color" content="#fcfbf9" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="favicon/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+    <link rel="stylesheet" href="stylesheet.css">
   </head>
 
   <body>
-    <!-- OUTER WRAPPER -->
-    <table style="width:100%;max-width:800px;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-      <tbody>
-        <tr>
-          <td style="padding:0;">
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></symbol>
+      <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></symbol>
+      <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></symbol>
+      <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></symbol>
+    </svg>
 
-            <!-- HEADER / INTRO -->
-            <table class="profile" style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:2.5%;width:63%;vertical-align:middle">
-                    <h1 class="name" style="text-align:center;">Youngjin Hong</h1>
-                    <p class="research-lead">I develop robot learning methods that connect vision-language reasoning with reliable physical execution.</p>
-                    <p class="availability"><strong>Seeking a 2027 research internship</strong><br>Robot learning and manipulation · <a href="mailto:hong0745@umn.edu">Get in touch</a></p>
-                    <nav class="contact-links" aria-label="Contact and profiles">
-                      <a href="mailto:hong0745@umn.edu">Email</a>
-                      <a href="data/YoungjinHong_CV.pdf">CV</a>
-                      <a href="https://scholar.google.com/citations?hl=en&amp;user=k_oI1lAAAAAJ">Scholar</a>
-                      <a href="https://www.linkedin.com/in/youngjin-hong-robot/">LinkedIn</a>
-                      <a href="https://github.com/Hongyoungjin">GitHub</a>
-                    </nav>
-                    <p>
-                      I am a PhD student in the Department of Electrical and Computer Engineering at <a href="https://twin-cities.umn.edu/">University of Minnesota (UMN)</a>, advised by
-                      <a href="https://choice.umn.edu/people">Prof. Changhyun Choi</a>.
-                      In the Choice Robotics Lab at the <a href="https://cse.umn.edu/mnri">Minnesota Robotics Institute (MnRI)</a>, I study Vision-Language-Action models, generative policies, and contact-rich manipulation.
-                    </p>
-                    <p>
-                      From May to September 2026, I was a research intern on the Optimization &amp; Robotics Team at
-                      <a href="https://www.merl.com/">Mitsubishi Electric Research Laboratories (MERL)</a>.
-                      I developed learning-based methods for robotic disassembly under pose uncertainty, integrating learned manipulation policies with compliant control and evaluating them on an industrial robot.
-                    </p>
-                    <p>
-                      Before joining UMN, I was a research engineer at
-                      <a href="https://www.hanwhaaerospace.com/eng/index.do">Hanwha Aerospace</a> (January–July 2024), where I built Isaac Sim environments and supported field testing for autonomous unmanned ground vehicles.
-                      I completed my master's and bachelor's in Mechanical Engineering at
-                      <a href="https://www.skku.edu/eng/">Sungkyunkwan University (SKKU)</a>, advised by
-                      <a href="https://rise.skku.edu/members/">Hyungpil Moon</a>.
-                    </p>
-                  </td>
-                  <td style="padding:2.5%;width:37%;max-width:37%">
-                    <!-- href/src 경로 통일 -->
-                    <a href="figures/YoungjinHong.jpg">
-                      <img style="width:100%;max-width:100%;object-fit:cover;border-radius:50%;" alt="profile photo"
-                           src="figures/YoungjinHong.jpg" class="hoverZoomLink">
-                    </a>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <!-- CURRENT SUBMISSIONS -->
-            <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:100%;vertical-align:middle">
-                    <h2>Under Review</h2>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+    <!-- NAV -->
+    <header class="site-nav">
+      <div class="container">
+        <a class="brand" href="#top"><span class="brand-mark">YH</span>Youngjin Hong</a>
+        <nav aria-label="Sections">
+          <ul class="nav-links">
+            <li><a href="#news">News</a></li>
+            <li><a href="#research">Research</a></li>
+            <li class="opt"><a href="#experience">Experience</a></li>
+            <li><a href="#talks">Talks</a></li>
+            <li class="opt"><a href="#service">Service</a></li>
+            <li><a href="data/YoungjinHong_CV.pdf">CV</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-            <table class="publication-list" style="width:100%;border:0;border-spacing:0 10px;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <video width="160" autoplay loop muted playsinline controls preload="metadata" aria-label="NUDGE robot rollout showing nominal and corrected actions">
-                      <source src="figures/NUDGE/nudge_rollout.mp4" type="video/mp4">
-                      <a href="figures/NUDGE/nudge_rollout.mp4">Watch the NUDGE rollout</a>
-                    </video>
-                    <br>
-                    <small>Nominal vs. corrected actions</small>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <span class="papertitle">NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency</span>
-                    <br>
-                    <strong>Youngjin Hong</strong>, Tian Xie, Mingen Li, Hantao Ye, Ross Worobel, Houjian Yu, Yang Zhao,
-                    <a href="https://choice.umn.edu/people">Changhyun Choi</a>
-                    <br>
-                    <em>Submitted to ICRA 2027</em>
-                    <p>Corrects delayed VLA actions using current feedback while keeping the base policy frozen.</p>
-                  </td>
-                </tr>
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <!-- Close-up camera from https://pointcast-wm.github.io/static/videos/planning_real_pose.mp4 -->
-                    <video width="160" autoplay loop muted playsinline controls preload="metadata" aria-label="POINTCAST real robot pushing a T-shaped block, at six times real time">
-                      <source src="figures/POINTCAST/pointcast_rollout.mp4" type="video/mp4">
-                      <a href="figures/POINTCAST/pointcast_rollout.mp4">Watch the POINTCAST rollout</a>
-                    </video>
-                    <br>
-                    <small>6× speed</small>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <span class="papertitle">POINTCAST: One World Model for Rigid, Articulated, and Deformable Object Manipulation</span>
-                    <br>
-                    Hantao Ye, Ross Worobel, Zhuoli Xie, Mingen Li, Houjian Yu,
-                    <strong>Youngjin Hong</strong>,
-                    <a href="https://choice.umn.edu/people">Changhyun Choi</a>
-                    <br>
-                    <em>Submitted to ICRA 2027</em>
-                    <br>
-                    <a href="https://pointcast-wm.github.io/">Project Page</a>
-                    <p>A shared world model predicts object motion across rigid, articulated, and deformable manipulation.</p>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+    <main id="main" class="container">
 
-            <!-- UNDER REVIEW SECTION TITLE -->
-            <!-- <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:100%;vertical-align:middle">
-                    <h2>Under Review</h2>
-                  </td>
-                </tr>
-              </tbody>
-            </table> -->
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div>
+          <p class="eyebrow">Vision-Language-Action Models · Robot Manipulation</p>
+          <h1>Youngjin Hong</h1>
+          <p class="affiliation">
+            <strong>Ph.D. Student</strong><span class="sep">/</span><a href="https://twin-cities.umn.edu/">University of Minnesota</a><span class="sep">/</span><a href="https://choice.umn.edu/people">Choice Robotics Lab</a>
+          </p>
 
-            <!-- UNDER REVIEW LIST-->
-            <!-- <table class="publication-list" style="width:100%;border:0;border-spacing:0 10px;border-collapse:separate;margin:0 auto;">
-              <tbody> -->
-                
-                <!-- LIBERO-LQ (ICML 2026 Submission) -->
-                <!-- <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <a href="figures/LIBERO-LQ/thumbnail.png"><img src="figures/LIBERO-LQ/thumbnail.png" width="160" alt="LIBERO-LQ thumbnail"></a>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                      <span class="papertitle">LIBERO-LQ: A Latency- and Quality-Aware Benchmark for Vision-Language-Action Models</span>
-                    <br>
-                    Tian Xie*,
-                    <strong>Youngjin Hong*</strong>,
-                    Zishen Wan,
-                    Jie Peng,
-                    Tianlnong Chen,
-                    <a href="https://choice.umn.edu/people">Changhyun Choi</a>,
-                    <a href="https://www.yangkatiezhao.net/">Katie Zhao</a>  (*Equal Contribution)
+          <p class="lead">I develop robot learning methods that connect vision-language reasoning with reliable physical execution.</p>
 
-                    <br>
-                    <em>Under review</em>
-                    <br>
-                    <a href="https://vla2026.github.io/libero-lq/">Project Page</a>
-                  </td>
-                </tr>
-                </tbody>
-            </table> -->
+          <p>
+            I am a PhD student in the Department of Electrical and Computer Engineering at the <a href="https://twin-cities.umn.edu/">University of Minnesota (UMN)</a>, advised by
+            <a href="https://choice.umn.edu/people">Prof. Changhyun Choi</a>.
+            In the Choice Robotics Lab at the <a href="https://cse.umn.edu/mnri">Minnesota Robotics Institute (MnRI)</a>, I study Vision-Language-Action models, multimodal robot learning, generative policies, and contact-rich manipulation.
+          </p>
+          <p>
+            From May to September 2026, I was a research intern on the Optimization &amp; Robotics Team at
+            <a href="https://www.merl.com/">Mitsubishi Electric Research Laboratories (MERL)</a>,
+            where I developed learning-based control methods for robust contact-rich robotic disassembly under pose uncertainty, integrating learned manipulation policies with compliant control on an industrial robot.
+          </p>
+          <p>
+            Before joining UMN, I was a research engineer at
+            <a href="https://www.hanwhaaerospace.com/eng/index.do">Hanwha Aerospace</a>, where I built Isaac Sim environments and supported field testing for autonomous unmanned ground vehicles.
+            I completed my master's and bachelor's in Mechanical Engineering at
+            <a href="https://www.skku.edu/eng/">Sungkyunkwan University (SKKU)</a>, advised by
+            <a href="https://rise.skku.edu/members/">Prof. Hyungpil Moon</a>.
+          </p>
 
-              <!-- PUBLICATIONS TITLE -->
-            <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:100%;vertical-align:middle">
-                    <h2>Publications</h2>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+          <div class="status"><span class="dot" aria-hidden="true"></span>Seeking a 2027 research internship <span class="muted">· robot learning and manipulation</span></div>
 
-            <!-- PUBLICATIONS LIST -->
+          <div class="buttons">
+            <a class="btn primary" href="mailto:hong0745@umn.edu"><svg><use href="#i-mail"/></svg>Email</a>
+            <a class="btn" href="data/YoungjinHong_CV.pdf"><svg><use href="#i-file"/></svg>CV</a>
+            <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=k_oI1lAAAAAJ"><svg><use href="#i-cap"/></svg>Scholar</a>
+            <a class="btn" href="https://www.linkedin.com/in/youngjin-hong-robot/"><svg><use href="#i-in"/></svg>LinkedIn</a>
+            <a class="btn" href="https://github.com/Hongyoungjin"><svg><use href="#i-gh"/></svg>GitHub</a>
+          </div>
+        </div>
 
-            <!-- LACY (ICRA 2026) -->
-             <table class="publication-list" style="width:100%;border:0;border-spacing:0 10px;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <a href="figures/LACY/thumbnail.png"><img src="figures/LACY/thumbnail.png" width="160" alt="LACY thumbnail"></a>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <!-- <a href="#"> -->
-                      <span class="papertitle">LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation</span>
-                    <!-- </a> -->
-                    <br>
-                    <strong>Youngjin Hong*</strong>,
-                    <a href="https://hjy-u.github.io/">Houjian Yu*</a>,
-                    <a href="https://www.linkedin.com/in/mingen-li-8b8110145/">Mingen Li</a>,
-                    <a href="https://choice.umn.edu/people">Changhyun Choi</a>  (*Equal Contribution)
-                    <br>
-                    <em>ICRA, 2026</em>
-                    <br>
-                    <a href="https://arxiv.org/abs/2511.02239">arXiv</a> | 
-                    <a href="https://vla2026.github.io/LACY/">Project Page</a>
-                    <p>A bidirectional language–action cycle learns action-to-language and language-to-action mappings, with a semantic consistency verifier that filters self-generated samples for reliable self-improvement.</p>
-                  </td>
-                </tr>
-                
-                <!-- DLORoute (ICRA 2026) -->
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <a href="figures/Hierarchical_DLO/thumbnail.png"><img src="figures/Hierarchical_DLO/thumbnail.png" width="160" alt="DLO thumbnail"></a>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <!-- <a href="#"> -->
-                      <span class="papertitle">Hierarchical DLO Routing with Reinforcement Learning and In-Context Vision-language Models</span>
-                    <!-- </a> -->
-                    <br>
-                    <a href="https://www.linkedin.com/in/mingen-li-8b8110145/">Mingen Li</a>,
-                    <a href="https://hjy-u.github.io/">Houjian Yu</a>,
-                    <a href="https://yixuanhuang98.github.io/">Yixuan Huang</a>,
-                    <strong>Youngjin Hong</strong>,
-                    <a href="https://choice.umn.edu/people">Changhyun Choi</a>
-                    <br>
-                    <em>ICRA, 2026</em> · <strong>Best Paper Award on Robot Learning Finalist</strong>
-                    <br>
-                    <a href="https://www.arxiv.org/abs/2510.19268">arXiv</a> | 
-                    <a href="https://icra2026-dloroute.github.io/DLORoute/">Project Page</a>
-                    <p>Combines reinforcement learning and in-context vision-language reasoning for hierarchical routing of deformable linear objects.</p>
-                  </td>
-                </tr>
-              
+        <figure class="portrait" style="margin:0">
+          <img src="figures/YoungjinHong.jpg" alt="Portrait of Youngjin Hong">
+          <figcaption>
+            Ph.D., Electrical Engineering, <a href="https://twin-cities.umn.edu/">UMN</a> · 2024–2029 (expected)<br>
+            M.S. / B.S., Mechanical Engineering, <a href="https://www.skku.edu/eng/">SKKU</a> · 2016–2024
+          </figcaption>
+        </figure>
+      </section>
 
-            
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <a href="figures/eccomas/thumbnail.png"><img src="figures/eccomas/thumbnail.png" width="160" alt="ECCOMAS thumbnail"></a>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <!-- <a href="https://sites.google.com/view/youngjincv/research/vision-based-stable-2d-planar-pushing-of-dishware-with-6-dof-manipulator?authuser=0"> -->
-                      <span class="papertitle">Vision-based Stable 2D Planar Pushing of Dishware with 6-DOF Manipulator</span>
-                    <!-- </a> -->
-                    <br>
-                    <strong>Youngjin Hong</strong>, Hong-ryul Jung, Sungwon Seo, Jeongmin Jeon, Jonghyun Kim, Hyungpil Moon
-                    <br>
-                    <em>ECCOMAS, 2023</em>
-                    <br>
-                    <a href="https://multibody2023.tecnico.ulisboa.pt/prog_MULTIBODY_WEB/MULTBODY2023_ABSTRACTS/ID_153_416_Multibody_2023__2D_Stable_Pushing_Algorithm-compressed.pdf">Paper</a> | 
-                    <a href="https://sites.google.com/view/youngjincv/research/vision-based-stable-2d-planar-pushing-of-dishware-with-6-dof-manipulator?authuser=0">Project Page</a>
-                  </td>
-                </tr>
+      <!-- NEWS -->
+      <section id="news">
+        <div class="section-head"><h2>News</h2><span class="rule"></span></div>
+        <ul class="news">
+          <li>
+            <time datetime="2026-12">Dec 2026</time>
+            <span class="tag talk">Talk</span>
+            <span class="text">I gave a research talk at the <a href="https://rirolab.kaist.ac.kr/">KAIST RIRO Lab</a>.</span>
+          </li>
+          <li>
+            <time datetime="2026-11">Nov 2026</time>
+            <span class="tag talk">Talk</span>
+            <span class="text">I gave a research talk at the <a href="https://slurm-lab-usc.github.io/">USC SLURM Lab</a>.</span>
+          </li>
+          <li>
+            <time datetime="2026-06">Jun 2026</time>
+            <span class="tag award">Award</span>
+            <span class="text">“Hierarchical DLO Routing with Reinforcement Learning and In-Context Vision-language Models” was named a <strong>Best Paper Finalist</strong> at <strong>ICRA 2026</strong>.</span>
+          </li>
+          <li>
+            <time datetime="2026-05">May 2026</time>
+            <span class="tag career">Career</span>
+            <span class="text">I joined <a href="https://www.merl.com/">Mitsubishi Electric Research Laboratories (MERL)</a> as a research intern.</span>
+          </li>
+          <li>
+            <time datetime="2026-01">Jan 2026</time>
+            <span class="tag paper">Paper</span>
+            <span class="text">Our paper “LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation” was accepted to <strong>ICRA 2026</strong>!</span>
+          </li>
+          <li>
+            <time datetime="2025-12">Dec 2025</time>
+            <span class="tag talk">Talk</span>
+            <span class="text">I gave a research talk at the <a href="https://rise.skku.edu/">SKKU RISE Lab</a>.</span>
+          </li>
+          <li>
+            <time datetime="2024-09">Sep 2024</time>
+            <span class="tag career">Career</span>
+            <span class="text">I started my Ph.D. at the <a href="https://twin-cities.umn.edu/">University of Minnesota</a>.</span>
+          </li>
+          <li>
+            <time datetime="2024-01">Jan 2024</time>
+            <span class="tag career">Career</span>
+            <span class="text">I joined <a href="https://www.hanwhaaerospace.com/eng/index.do">Hanwha Aerospace</a>, working on self-driving development for unmanned ground vehicles (UGVs).</span>
+          </li>
+          <li>
+            <time datetime="2022-02">Feb 2022</time>
+            <span class="tag career">Career</span>
+            <span class="text">I joined the <a href="https://rise.skku.edu/">SKKU RISE Lab</a> as an M.S. student.</span>
+          </li>
+        </ul>
+      </section>
 
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <a href="figures/iccas/thumbnail.png"><img src="figures/iccas/thumbnail.png" width="160" alt="ICCAS thumbnail"></a>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <!-- <a href="https://sites.google.com/view/youngjincv/research/transformable-fingertip-to-augment-tableware-grasp-capability?authuser=0"> -->
-                      <span class="papertitle">Passive Transformable Fingertip to Augment Tableware Grasp Capability</span>
-                    <!-- </a> -->
-                    <br>
-                    Haejoon Seong*, <strong>Youngjin Hong*</strong>, Hong-ryul Jung*, Myeongyun Doh* (Equal Contribution), Jonghyun Kim, Hyungpil Moon
-                    <br>
-                    <em>ICCAS, 2022</em>
-                    <br>
-                    <a href="https://ieeexplore.ieee.org/document/10003750">Paper</a> | 
-                    <a href="https://sites.google.com/view/youngjincv/research/transformable-fingertip-to-augment-tableware-grasp-capability?authuser=0">Project Page</a>
-                  
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+      <!-- RESEARCH -->
+      <section id="research">
+        <div class="section-head"><h2>Research</h2><span class="rule"></span><span class="aside">* equal contribution</span></div>
 
-            <!-- SELECTED PROJECTS -->
-            <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:100%;vertical-align:middle">
-                    <h2>Selected Projects</h2>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+        <h3 class="subhead">Under Review</h3>
+        <div class="pubs">
 
-            <table class="publication-list" style="width:100%;border:0;border-spacing:0 10px;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <video width="160" autoplay loop muted playsinline controls preload="metadata" aria-label="ETRI language-guided person tracking and re-identification demonstration, at four times playback speed">
-                      <source src="figures/etri/sentinel_preview.mp4" type="video/mp4">
-                      <a href="figures/etri/sentinel_preview.mp4">Watch the ETRI demonstration</a>
-                    </video>
-                    <br>
-                    <small>4× speed</small>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <span class="papertitle">VLM-Guided Person Re-Identification and Tracking</span>
-                    <br>
-                    Collaboration with ETRI · <em>September 2025–Present</em>
-                    <br>
-                    <a href="figures/etri/sentinel_preview.mp4">Video</a>
-                    <p>A language-guided person tracking pipeline integrating YOLOv11-L, ByteTrack, and LLaVA-NeXT to identify and re-identify a described target in continuous video. An adaptive triggering mechanism invokes VLM reasoning during initialization, target loss, low-confidence tracking, or periodic verification.</p>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+          <!-- Breaking the Habit -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <video autoplay loop muted playsinline preload="metadata" aria-label="Simulated robot reaching for the instructed object instead of the familiar one">
+                <source src="figures/BreakingTheHabit/method_rollout.mp4" type="video/mp4">
+              </video>
+            </figure>
+            <div>
+              <div class="badges"><span class="badge review">Under review</span></div>
+              <h3>Breaking the Habit: Reach-Point Constraints for Counterfactual Instructions in VLAs</h3>
+              <p class="authors"><span class="me">Youngjin Hong</span>, Hantao Ye, Mingen Li, <a href="https://choice.umn.edu/people">Changhyun Choi</a></p>
+              <p class="summary">VLAs often act on the familiar object even when the instruction names another. We constrain where a frozen VLA reaches in its last flow steps to reach to the instructed object without making additional demonstrations or retraining.</p>
+            </div>
+          </article>
 
-            <!-- TALKS TITLE -->
-            <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:100%;vertical-align:middle">
-                    <h2>Talks and Presentations</h2>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+          <!-- JEPA-Tuner -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <a href="https://qujx.github.io/JEPA-Tuner-Website/"><img src="figures/JEPA-Tuner/thumbnail.jpg" alt="JEPA-Tuner overview: joint fine-tuning and asynchronous execution with an action-conditioned predictor" loading="lazy"></a>
+            </figure>
+            <div>
+              <div class="badges"><span class="badge review">Under review</span><span class="badge">arXiv 2026</span></div>
+              <h3><a href="https://arxiv.org/abs/2611.29096">JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models</a></h3>
+              <p class="authors">Jingxiang Qu, Tian Xie, <span class="me">Youngjin Hong</span>, <a href="https://choice.umn.edu/people">Changhyun Choi</a>, <a href="https://www.yangkatiezhao.net/">Yang Katie Zhao</a>, Yi Liu</p>
+              <p class="summary">An action-conditioned predictor learns, during fine-tuning, how guidance and robot state evolve under actions. At deployment, the same predictor anticipates the guidance at the next chunk boundary, enabling smooth asynchronous execution without overlap correction.</p>
+              <div class="links">
+                <a href="https://qujx.github.io/JEPA-Tuner-Website/"><svg><use href="#i-globe"/></svg>Project Page</a>
+                <a href="https://arxiv.org/abs/2611.29096"><svg><use href="#i-file"/></svg>arXiv</a>
+              </div>
+            </div>
+          </article>
 
-            <!-- TALKS LIST -->
-            <table class="publication-list" style="width:100%;border:0;border-spacing:0 10px;border-collapse:separate;margin:0 auto;">
-              <tbody>
+          <!-- NUDGE -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <video autoplay loop muted playsinline preload="metadata" aria-label="NUDGE robot rollout showing nominal and corrected actions">
+                <source src="figures/NUDGE/nudge_rollout.mp4" type="video/mp4">
+              </video>
+              <figcaption>Nominal vs. corrected actions</figcaption>
+            </figure>
+            <div>
+              <div class="badges"><span class="badge review">Submitted to ICRA 2027</span></div>
+              <h3>NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency</h3>
+              <p class="authors"><span class="me">Youngjin Hong</span>, Tian Xie, Mingen Li, Hantao Ye, Ross Worobel, Houjian Yu, Yang Zhao, <a href="https://choice.umn.edu/people">Changhyun Choi</a></p>
+              <p class="summary">Corrects delayed VLA actions using current feedback while keeping the base policy frozen.</p>
+            </div>
+          </article>
 
+          <!-- POINTCAST -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <video autoplay loop muted playsinline preload="metadata" aria-label="POINTCAST point-set state of a cloth, showing kNN-local attention and cross-attention to actor points">
+                <source src="figures/POINTCAST/pointcast_points.mp4" type="video/mp4">
+              </video>
+              <figcaption>Point-set state: local and actor attention</figcaption>
+            </figure>
+            <div>
+              <div class="badges"><span class="badge review">Submitted to ICRA 2027</span></div>
+              <h3><a href="https://arxiv.org/abs/2609.28393">POINTCAST: One World Model for Rigid, Articulated, and Deformable Object Manipulation</a></h3>
+              <p class="authors">Hantao Ye, Ross Worobel, Zhuoli Xie, Mingen Li, Houjian Yu, <span class="me">Youngjin Hong</span>, <a href="https://choice.umn.edu/people">Changhyun Choi</a></p>
+              <p class="summary">A shared world model predicts object motion across rigid, articulated, and deformable manipulation.</p>
+              <div class="links">
+                <a href="https://pointcast-wm.github.io/"><svg><use href="#i-globe"/></svg>Project Page</a>
+                <a href="https://arxiv.org/abs/2609.28393"><svg><use href="#i-file"/></svg>arXiv</a>
+              </div>
+            </div>
+          </article>
+        </div>
 
-                <!-- Invited Talk at Sungkyunkwan University (SKKU), 2025 -->
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <a href="figures/invited_talk/skku_2025.jpg"><img src="figures/invited_talk/skku_2025.jpg" width="160" alt="Invited Talk thumbnail"></a>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                      <span class="papertitle">Bridging Language-Action Reasoning and Physical Execution in Robotic Manipulation</span>
-                    <br>
-                    <strong>Youngjin Hong</strong>
-                    <br>
-                    <em>Invited Talk at Sungkyunkwan University (SKKU), 2025</em>
-                    <br>
-                    <a href="https://youtu.be/sRAWTpVYEz8">Youtube</a>
-                  </td>
-                </tr>
+        <h3 class="subhead">Publications</h3>
+        <div class="pubs">
 
-                <!-- # IROS 2023 Poster -->
-                <tr>
-                  <td style="padding:16px;width:20%;vertical-align:middle">
-                    <a href="figures/iros2023/thumbnail.png"><img src="figures/iros2023/thumbnail.png" width="160" alt="IROS thumbnail"></a>
-                  </td>
-                  <td style="padding:8px;width:80%;vertical-align:middle">
-                    <!-- <a href="https://sites.google.com/view/youngjincv/research/transformable-fingertip-to-augment-tableware-grasp-capability?authuser=0"> -->
-                      <span class="papertitle">Stable Dishware Pushing via Convolutional Neural Networks</span>
-                    <!-- </a> -->
-                    <br>
-                    <strong>Youngjin Hong</strong>, Sungwon Seo, Hong-ryul Jung, Jeongmin Jeon, Jonghyun Kim, Hyungpil Moon
-                    <br>
-                    <em>IROS, 2023 (Poster, Late Breaking Results)</em>
-                    <br>
-                    <a href="https://sites.google.com/view/youngjincv/research/stable-dishware-pushing-via-convolutional-neural-networks?authuser=0">Project Page</a>
-                  </td>
-                </tr>
+          <!-- LACY (ICRA 2026) -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <a href="https://vla2026.github.io/LACY/"><img src="figures/LACY/thumbnail.png" alt="LACY overview" loading="lazy"></a>
+            </figure>
+            <div>
+              <div class="badges"><span class="badge venue">ICRA 2026</span></div>
+              <h3><a href="https://arxiv.org/abs/2511.02239">LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation</a></h3>
+              <p class="authors"><span class="me">Youngjin Hong*</span>, <a href="https://hjy-u.github.io/">Houjian Yu*</a>, <a href="https://www.linkedin.com/in/mingen-li-8b8110145/">Mingen Li</a>, <a href="https://choice.umn.edu/people">Changhyun Choi</a></p>
+              <p class="summary">A bidirectional language–action cycle learns action-to-language and language-to-action mappings, with a semantic consistency verifier that filters self-generated samples for reliable self-improvement.</p>
+              <div class="links">
+                <a href="https://vla2026.github.io/LACY/"><svg><use href="#i-globe"/></svg>Project Page</a>
+                <a href="https://arxiv.org/abs/2511.02239"><svg><use href="#i-file"/></svg>arXiv</a>
+              </div>
+            </div>
+          </article>
 
+          <!-- DLORoute (ICRA 2026) -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <a href="https://icra2026-dloroute.github.io/DLORoute/"><img src="figures/Hierarchical_DLO/thumbnail.png" alt="Hierarchical DLO routing overview" loading="lazy"></a>
+            </figure>
+            <div>
+              <div class="badges">
+                <span class="badge venue">ICRA 2026</span>
+                <span class="badge award"><svg width="12" height="12"><use href="#i-trophy"/></svg>Best Paper Award on Robot Learning Finalist</span>
+              </div>
+              <h3><a href="https://www.arxiv.org/abs/2510.19268">Hierarchical DLO Routing with Reinforcement Learning and In-Context Vision-language Models</a></h3>
+              <p class="authors"><a href="https://www.linkedin.com/in/mingen-li-8b8110145/">Mingen Li</a>, <a href="https://hjy-u.github.io/">Houjian Yu</a>, <a href="https://yixuanhuang98.github.io/">Yixuan Huang</a>, <span class="me">Youngjin Hong</span>, <a href="https://choice.umn.edu/people">Changhyun Choi</a></p>
+              <p class="summary">Combines reinforcement learning and in-context vision-language reasoning for hierarchical routing of deformable linear objects.</p>
+              <div class="links">
+                <a href="https://icra2026-dloroute.github.io/DLORoute/"><svg><use href="#i-globe"/></svg>Project Page</a>
+                <a href="https://www.arxiv.org/abs/2510.19268"><svg><use href="#i-file"/></svg>arXiv</a>
+              </div>
+            </div>
+          </article>
 
-              
+          <!-- ECCOMAS 2023 -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <img src="figures/eccomas/thumbnail.png" alt="Dishware pushing thumbnail" loading="lazy">
+            </figure>
+            <div>
+              <div class="badges"><span class="badge venue">ECCOMAS 2023</span></div>
+              <h3>Vision-based Stable 2D Planar Pushing of Dishware with 6-DOF Manipulator</h3>
+              <p class="authors"><span class="me">Youngjin Hong</span>, Hong-ryul Jung, Sungwon Seo, Jeongmin Jeon, Jonghyun Kim, Hyungpil Moon</p>
+              <div class="links">
+                <a href="https://multibody2023.tecnico.ulisboa.pt/prog_MULTIBODY_WEB/MULTBODY2023_ABSTRACTS/ID_153_416_Multibody_2023__2D_Stable_Pushing_Algorithm-compressed.pdf"><svg><use href="#i-file"/></svg>Paper</a>
+                <a href="https://sites.google.com/view/youngjincv/research/vision-based-stable-2d-planar-pushing-of-dishware-with-6-dof-manipulator?authuser=0"><svg><use href="#i-globe"/></svg>Project Page</a>
+              </div>
+            </div>
+          </article>
 
+          <!-- ICCAS 2022 -->
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <img src="figures/iccas/thumbnail.png" alt="Transformable fingertip thumbnail" loading="lazy">
+            </figure>
+            <div>
+              <div class="badges"><span class="badge venue">ICCAS 2022</span></div>
+              <h3>Passive Transformable Fingertip to Augment Tableware Grasp Capability</h3>
+              <p class="authors">Haejoon Seong*, <span class="me">Youngjin Hong*</span>, Hong-ryul Jung*, Myeongyun Doh*, Jonghyun Kim, Hyungpil Moon</p>
+              <div class="links">
+                <a href="https://ieeexplore.ieee.org/document/10003750"><svg><use href="#i-file"/></svg>Paper</a>
+                <a href="https://sites.google.com/view/youngjincv/research/transformable-fingertip-to-augment-tableware-grasp-capability?authuser=0"><svg><use href="#i-globe"/></svg>Project Page</a>
+              </div>
+            </div>
+          </article>
+        </div>
 
+        <h3 class="subhead">Selected Projects</h3>
+        <div class="pubs">
+          <article class="pub">
+            <figure class="media" style="margin:0">
+              <video autoplay loop muted playsinline preload="metadata" aria-label="ETRI language-guided person tracking and re-identification demonstration, at four times playback speed">
+                <source src="figures/etri/sentinel_preview.mp4" type="video/mp4">
+              </video>
+              <figcaption>4× speed</figcaption>
+            </figure>
+            <div>
+              <div class="badges"><span class="badge">Collaboration with ETRI</span><span class="badge">Sep 2025 – Present</span></div>
+              <h3>VLM-Guided Person Re-Identification and Tracking</h3>
+              <p class="summary">A language-guided person tracking pipeline integrating YOLOv11-L, ByteTrack, and LLaVA-NeXT to identify and re-identify a described target in continuous video. An adaptive triggering mechanism invokes VLM reasoning only at initialization, target loss, or low confidence.</p>
+              <div class="links">
+                <a href="figures/etri/sentinel_preview.mp4"><svg><use href="#i-play"/></svg>Video</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-              </tbody>
-            </table>
+      <!-- EXPERIENCE & EDUCATION -->
+      <section id="experience">
+        <div class="section-head"><h2>Experience &amp; Education</h2><span class="rule"></span></div>
+        <div class="two-col">
+          <div>
+            <h3 class="subhead">Experience</h3>
+            <ul class="timeline">
+              <li>
+                <div class="role">Research Intern</div>
+                <div class="org"><a href="https://www.merl.com/">Mitsubishi Electric Research Laboratories (MERL)</a>, Optimization &amp; Robotics Team · Cambridge, MA</div>
+                <div class="when">May 2026 – Sep 2026</div>
+              </li>
+              <li>
+                <div class="role">Research Assistant</div>
+                <div class="org"><a href="https://choice.umn.edu/people">Choice Robotics Lab</a>, University of Minnesota · Minneapolis, MN</div>
+                <div class="when">Sep 2024 – Present</div>
+              </li>
+              <li>
+                <div class="role">Robot Research Engineer</div>
+                <div class="org"><a href="https://www.hanwhaaerospace.com/eng/index.do">Hanwha Aerospace</a>, Manned-Unmanned Teaming (MUM-T) Research Center · Seoul, Korea</div>
+                <div class="when">Jan 2024 – Jul 2024</div>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="subhead">Education</h3>
+            <ul class="timeline">
+              <li>
+                <div class="role">Ph.D. in Electrical Engineering</div>
+                <div class="org"><a href="https://twin-cities.umn.edu/">University of Minnesota</a> · Minneapolis, MN</div>
+                <div class="when">Sep 2024 – May 2029 (expected)</div>
+              </li>
+              <li>
+                <div class="role">M.S. / B.S. in Mechanical Engineering</div>
+                <div class="org"><a href="https://www.skku.edu/eng/">Sungkyunkwan University</a> · Suwon, Korea</div>
+                <div class="when">Mar 2016 – Feb 2024</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-            <!-- SERVICES -->
-            <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:0 auto;">
-              <tbody>
-                <tr>
-                  <td style="padding:16px;width:100%;vertical-align:middle">
-                    <h2>Academic Services</h2>
-                    <p><strong>Reviewer for</strong> IROS, CoRL, CPHS 2026 Workshop, and IEEE Robotics and Automation Letters (RA-L).</p>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+      <!-- TALKS -->
+      <section id="talks">
+        <div class="section-head"><h2>Talks &amp; Presentations</h2><span class="rule"></span></div>
+        <ul class="talks">
+          <li>
+            <time datetime="2026-12">Dec 2026</time>
+            <div>
+              <div class="title">Getting More out of Robot Foundation Models at Deployment, Without New Demonstrations</div>
+              <div class="where">Invited Talk · <a href="https://rirolab.kaist.ac.kr/">KAIST RIRO Lab</a></div>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-11">Nov 2026</time>
+            <div>
+              <div class="title">Prediction as Supervision: From Language Grounding to Physical Execution in Robotic Manipulation</div>
+              <div class="where">Invited Talk · University of Southern California</div>
+            </div>
+          </li>
+          <li>
+            <time datetime="2025-12">Dec 2025</time>
+            <div>
+              <div class="title">Bridging Language-Action Reasoning and Physical Execution in Robotic Manipulation</div>
+              <div class="where">Invited Talk · <a href="https://rise.skku.edu/">SKKU RISE Lab</a></div>
+            </div>
+          </li>
+          <li>
+            <time datetime="2023">2023</time>
+            <div>
+              <div class="title">Stable Dishware Pushing via Convolutional Neural Networks</div>
+              <div class="where">IROS 2023 · Poster, Late Breaking Results · <span class="me">Youngjin Hong</span>, Sungwon Seo, Hong-ryul Jung, Jeongmin Jeon, Jonghyun Kim, Hyungpil Moon · <a href="https://sites.google.com/view/youngjincv/research/stable-dishware-pushing-via-convolutional-neural-networks?authuser=0">Project Page</a></div>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-          </td>
-        </tr>
-      </tbody>
-    </table>
+      <!-- SERVICE -->
+      <section id="service">
+        <div class="section-head"><h2>Academic Service</h2><span class="rule"></span></div>
+        <dl class="service">
+          <dt>Reviewer</dt>
+          <dd>
+            <span class="chip">ICRA</span>
+            <span class="chip">IROS</span>
+            <span class="chip">RSS</span>
+            <span class="chip">CoRL</span>
+            <span class="chip">IEEE RA-L</span>
+            <span class="chip">CPHS 2026 Workshop</span>
+          </dd>
+        </dl>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <span>© 2026 Youngjin Hong</span>
+        <span>Last updated December 2026 · Based on <a href="https://github.com/jonbarron/website">Jon Barron's template</a></span>
+      </div>
+    </footer>
   </body>
 </html>
