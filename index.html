@@ -13,12 +13,14 @@
         try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
       })();
     </script>
-    <link rel="icon" href="favicon/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="favicon/favicon.ico?v=2" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png?v=2">
+    <link rel="manifest" href="favicon/site.webmanifest">
     <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
-    <link rel="stylesheet" href="stylesheet.css?v=20261210b">
+    <link rel="stylesheet" href="stylesheet.css?v=20261211">
   </head>
 
   <body>
@@ -73,21 +75,12 @@
           <p class="lead">I develop robot learning methods that connect vision-language reasoning with reliable physical execution.</p>
 
           <p>
-            I am a PhD student in the Department of Electrical and Computer Engineering at the <a href="https://twin-cities.umn.edu/">University of Minnesota (UMN)</a>, advised by
-            <a href="https://choice.umn.edu/people">Prof. Changhyun Choi</a>.
-            In the Choice Robotics Lab at the <a href="https://cse.umn.edu/mnri">Minnesota Robotics Institute (MnRI)</a>, I study Vision-Language-Action models, multimodal robot learning, generative policies, and contact-rich manipulation.
+            I am a Ph.D. student in Electrical and Computer Engineering at the <a href="https://twin-cities.umn.edu/">University of Minnesota</a>, advised by <a href="https://choice.umn.edu/people">Prof. Changhyun Choi</a> in the Choice Robotics Lab.
+            I study Vision-Language-Action models, generative policies, and contact-rich manipulation.
           </p>
           <p>
-            From May to September 2026, I was a research intern on the Optimization &amp; Robotics Team at
-            <a href="https://www.merl.com/">Mitsubishi Electric Research Laboratories (MERL)</a>,
-            where I developed learning-based control methods for robust contact-rich robotic disassembly under pose uncertainty, integrating learned manipulation policies with compliant control on an industrial robot.
-          </p>
-          <p>
-            Before joining UMN, I was a research engineer at
-            <a href="https://www.hanwhaaerospace.com/eng/index.do">Hanwha Aerospace</a>, where I built Isaac Sim environments and supported field testing for autonomous unmanned ground vehicles.
-            I completed my master's and bachelor's in Mechanical Engineering at
-            <a href="https://www.skku.edu/eng/">Sungkyunkwan University (SKKU)</a>, advised by
-            <a href="https://rise.skku.edu/members/">Prof. Hyungpil Moon</a>.
+            Previously, I was a research intern at <a href="https://www.merl.com/">MERL</a> (2026) and a research engineer at <a href="https://www.hanwhaaerospace.com/eng/index.do">Hanwha Aerospace</a> (2024).
+            I received my M.S. and B.S. in Mechanical Engineering from <a href="https://www.skku.edu/eng/">Sungkyunkwan University</a>, advised by <a href="https://rise.skku.edu/members/">Prof. Hyungpil Moon</a>.
           </p>
 
           <div class="status"><span class="dot" aria-hidden="true"></span>Seeking a 2027 research internship <span class="muted">· robot learning and manipulation</span></div>
@@ -112,7 +105,7 @@
 
       <!-- NEWS -->
       <section id="news">
-        <div class="section-head"><h2>News</h2><span class="rule"></span></div>
+        <div class="section-head"><h2>News</h2><span class="rule"></span><a class="aside" href="news.html">All news →</a></div>
         <ul class="news">
           <li>
             <time datetime="2026-12">Dec 2026</time>
@@ -138,26 +131,6 @@
             <time datetime="2026-01">Jan 2026</time>
             <span class="tag paper">Paper</span>
             <span class="text">Our paper “LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation” was accepted to <strong>ICRA 2026</strong>!</span>
-          </li>
-          <li>
-            <time datetime="2025-12">Dec 2025</time>
-            <span class="tag talk">Talk</span>
-            <span class="text">I gave a research talk at the <a href="https://rise.skku.edu/">SKKU RISE Lab</a>.</span>
-          </li>
-          <li>
-            <time datetime="2024-09">Sep 2024</time>
-            <span class="tag career">Career</span>
-            <span class="text">I started my Ph.D. at the <a href="https://twin-cities.umn.edu/">University of Minnesota</a>.</span>
-          </li>
-          <li>
-            <time datetime="2024-01">Jan 2024</time>
-            <span class="tag career">Career</span>
-            <span class="text">I joined <a href="https://www.hanwhaaerospace.com/eng/index.do">Hanwha Aerospace</a>, working on self-driving development for unmanned ground vehicles (UGVs).</span>
-          </li>
-          <li>
-            <time datetime="2022-02">Feb 2022</time>
-            <span class="tag career">Career</span>
-            <span class="text">I joined the <a href="https://rise.skku.edu/">SKKU RISE Lab</a> as an M.S. student.</span>
           </li>
         </ul>
       </section>
