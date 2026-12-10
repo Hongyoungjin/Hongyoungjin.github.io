@@ -13,6 +13,8 @@
   --accent: #7a0019;          /* UMN maroon */
   --accent-soft: #f6e9ec;
   --link: #8c1d2f;
+  --link-line: transparent;
+  --accent-text: #7a0019;
   --link-hover: #c0392b;
   --gold: #8a6100;
   --gold-soft: #fff4d6;
@@ -25,29 +27,31 @@
   --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-  color-scheme: light dark;
+  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121214;
-    --surface: #1a1a1d;
-    --text: #ece9e6;
-    --muted: #b0aaa4;
-    --faint: #847e78;
-    --line: #2a2a2e;
-    --accent: #e0627a;
-    --accent-soft: #3a1820;
-    --link: #f08da0;
-    --link-hover: #ffc1cc;
-    --gold: #f2c75c;
-    --gold-soft: #33290f;
-    --gold-line: #5c4a1a;
-    --blue: #8fb6ef;
-    --blue-soft: #1a2638;
-    --green: #4ccb7a;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .25);
-  }
+/* Dark theme: toggled with the sun/moon button (light is the default) */
+:root[data-theme="dark"] {
+  --bg: #121214;
+  --surface: #1a1a1d;
+  --text: #ece9e6;
+  --muted: #b0aaa4;
+  --faint: #847e78;
+  --line: #2a2a2e;
+  --accent: #9b1c33;          /* maroon, lifted slightly for dark backgrounds */
+  --accent-soft: #3a1018;
+  --accent-text: #b8324a;
+  --link: #ece9e6;
+  --link-hover: #ffffff;
+  --link-line: #b0263f;
+  --gold: #f2c75c;
+  --gold-soft: #33290f;
+  --gold-line: #5c4a1a;
+  --blue: #8fb6ef;
+  --blue-soft: #1a2638;
+  --green: #4ccb7a;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .25);
+  color-scheme: dark;
 }
 
 *,
@@ -66,8 +70,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-a { color: var(--link); text-decoration: none; transition: color .15s ease; }
-a:hover, a:focus-visible { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+a { color: var(--link); text-decoration: underline; text-decoration-color: var(--link-line); text-decoration-thickness: 1.5px; text-underline-offset: 3px; transition: color .15s ease; }
+.btn, .brand, .nav-links a, .skip-link { text-decoration: none; }
+a:hover, a:focus-visible { color: var(--link-hover); text-decoration: underline; text-decoration-color: currentColor; text-underline-offset: 3px; }
 
 img, video { max-width: 100%; display: block; }
 
@@ -102,6 +107,17 @@ img, video { max-width: 100%; display: block; }
 .nav-links { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
 .nav-links a { color: var(--muted); font-size: 14px; }
 .nav-links a:hover { color: var(--text); text-decoration: none; }
+.nav-right { display: flex; align-items: center; gap: 18px; }
+.theme-toggle {
+  display: grid; place-items: center; width: 34px; height: 34px; padding: 0;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
+  color: var(--muted); cursor: pointer; transition: color .15s ease, border-color .15s ease;
+}
+.theme-toggle:hover { color: var(--text); border-color: var(--accent); }
+.theme-toggle svg { width: 17px; height: 17px; }
+.theme-toggle .moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .moon { display: block; }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -114,7 +130,7 @@ img, video { max-width: 100%; display: block; }
 .eyebrow {
   margin: 0 0 12px;
   font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 .hero h1 {
   margin: 0;
@@ -196,7 +212,7 @@ section { padding: 36px 0; }
 }
 .tag.paper { background: var(--blue-soft); color: var(--blue); }
 .tag.award { background: var(--gold-soft); color: var(--gold); }
-.tag.talk  { background: var(--accent-soft); color: var(--accent); }
+.tag.talk  { background: var(--accent-soft); color: var(--accent-text); }
 .tag.career { background: color-mix(in srgb, var(--green) 14%, transparent); color: var(--green); }
 
 /* ---------- Publication cards ---------- */
@@ -311,3 +327,6 @@ footer a { color: var(--faint); }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Keep titles and author lists clean; underline only body links */
+.pub h3 a, .authors a, .portrait figcaption a, .timeline .org a, footer a { text-decoration-color: transparent; }
