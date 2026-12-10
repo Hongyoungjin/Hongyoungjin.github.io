@@ -330,3 +330,18 @@ footer a { color: var(--faint); }
 
 /* Keep titles and author lists clean; underline only body links */
 .pub h3 a, .authors a, .portrait figcaption a, .timeline .org a, footer a { text-decoration-color: transparent; }
+
+/* Collapsible earlier experience */
+.more { margin-top: 14px; }
+.more summary {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none;
+  font-size: 13.5px; color: var(--muted); padding: 4px 10px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: "▾"; font-size: 11px; transition: transform .15s ease; }
+.more[open] summary::after { transform: rotate(180deg); }
+.more summary:hover { color: var(--text); border-color: var(--accent); }
+.more .open, .more[open] .closed { display: none; }
+.more[open] .open { display: inline; }
+.more[open] summary { margin-bottom: 16px; }
