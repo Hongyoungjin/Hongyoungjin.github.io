@@ -25,9 +25,24 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Check secrets
+        id: secrets
+        env:
+          OVERLEAF_PROJECT_ID: ${{ secrets.OVERLEAF_PROJECT_ID }}
+          OVERLEAF_TOKEN: ${{ secrets.OVERLEAF_TOKEN }}
+        run: |
+          if [ -z "$OVERLEAF_PROJECT_ID" ] || [ -z "$OVERLEAF_TOKEN" ]; then
+            echo "::warning::OVERLEAF_PROJECT_ID / OVERLEAF_TOKEN not set; skipping CV update."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.secrets.outputs.ready == 'true'
 
       - name: Clone Overleaf project
+        if: steps.secrets.outputs.ready == 'true'
         env:
           OVERLEAF_PROJECT_ID: ${{ secrets.OVERLEAF_PROJECT_ID }}
           OVERLEAF_TOKEN: ${{ secrets.OVERLEAF_TOKEN }}
@@ -36,12 +51,14 @@ jobs:
           test -f /tmp/overleaf/resume.tex
 
       - name: Install LaTeX
+        if: steps.secrets.outputs.ready == 'true'
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends \
             texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern poppler-utils
 
       - name: Build public CV
+        if: steps.secrets.outputs.ready == 'true'
         working-directory: /tmp/overleaf
         run: |
           for i in 1 2; do
@@ -56,6 +73,7 @@ jobs:
           fi
 
       - name: Commit if changed
+        if: steps.secrets.outputs.ready == 'true'
         run: |
           if [ -f data/YoungjinHong_CV.pdf ] && \
              [ "$(pdftotext /tmp/overleaf/resume_public.pdf - | sha256sum)" = "$(pdftotext data/YoungjinHong_CV.pdf - | sha256sum)" ]; then
